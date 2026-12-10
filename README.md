@@ -8,6 +8,6 @@ Formado em Análise e Desenvolvimento de Sistemas. Busco minha primeira oportuni
 
 🛠️ **Stack:** JavaScript · React · Node.js · HTML · CSS · Firebase · Git · GitHub
 
-💼 **O que trago de diferente:** 5 anos liderando equipes de atendimento — KPIs, treinamentos e melhoria de processos (+10% qualidade, +11% CSAT). Comunicação, organização e resolução de problemas sob pressão.
+💼 **O que trago de diferente:** 5 anos liderando equipes de atendimento — KPIs, treinamentos e melhoria de processos. Comunicação, organização e resolução de problemas sob pressão.
 
 📫 [Portfólio](https://www.eduardorovieira.com.br/) · [LinkedIn](https://www.linkedin.com/in/eduardo-ro-vieira) · eduardo.ro.vieira@proton.me
