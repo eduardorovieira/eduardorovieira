@@ -2,7 +2,7 @@
 
 **Desenvolvedor Web Júnior | JavaScript · React · Node.js | São Paulo, SP**
 
-Formado em Análise e Desenvolvimento de Sistemas. Busco minha primeira oportunidade como dev júnior ou estágio, de preferência remota.
+Formado em Análise e Desenvolvimento de Sistemas. Busco minha primeira oportunidade como dev júnior ou estágio.
 
 🚀 **Projeto em destaque:** [SONUS](https://github.com/eduardorovieira/sonus) — player web de sons ambientes em loop infinito (React, Vite, Firebase, PWA). [Acesse o projeto](https://sonus-iota.vercel.app/)
 
